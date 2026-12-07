@@ -144,7 +144,7 @@ An update is kept when all of this holds, and rolled back when it does not.
 - `homepage-dashboard.service` is active.
 - Port 8082 answers at `/api/healthcheck`.
 
-Manifest version 13, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
+Manifest version 1.0, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
 
 <!-- manifest:end -->
 
