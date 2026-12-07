@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 13,
   "name": "homepage",
   "nixpkgs": "nixos-unstable",
   "icon": "homepage",
@@ -30,6 +30,6 @@
     "http": { "port": 8082, "path": "/api/healthcheck" }
   },
   "services": [
-    { "unit": "homepage-dashboard.service", "icon": "homepage" }
+    { "unit": "homepage-dashboard.service", "icon": "homepage", "package": "config.services.homepage-dashboard.package" }
   ]
 }
