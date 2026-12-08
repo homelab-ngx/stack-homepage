@@ -116,6 +116,12 @@ To restore, or to move an existing install in:
 <!-- manifest:start -->
 <!-- Made from homelab-stack.json. Change the manifest, not these lines. -->
 
+Homepage start page and application dashboard with service widgets.
+
+## Services
+
+- [Homepage](https://gethomepage.dev) (`homepage-dashboard.service`): Start page and application dashboard with service API integrations.
+
 ## Grants
 
 You approve each of these before the stack starts.
@@ -144,7 +150,7 @@ An update is kept when all of this holds, and rolled back when it does not.
 - `homepage-dashboard.service` is active.
 - Port 8082 answers at `/api/healthcheck`.
 
-Manifest version 1.0, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
+Manifest version 1.1, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
 
 <!-- manifest:end -->
 
