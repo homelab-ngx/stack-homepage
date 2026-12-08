@@ -1,9 +1,19 @@
 {
   "$schema": "https://homelab-ngx.com/schema/stack-1.json",
-  "version": "1.0",
+  "version": "1.1",
   "name": "homepage",
+  "description": "Homepage start page and application dashboard with service widgets.",
   "nixpkgs": "nixos-unstable",
-  "services": [{ "unit": "homepage-dashboard.service", "icon": "homepage", "package": "config.services.homepage-dashboard.package" }],
+  "services": [
+    {
+      "unit": "homepage-dashboard.service",
+      "label": "Homepage",
+      "description": "Start page and application dashboard with service API integrations.",
+      "upstream": "https://gethomepage.dev",
+      "icon": "homepage",
+      "package": "config.services.homepage-dashboard.package"
+    }
+  ],
   "grants": {
     "routes": [{ "host": "home", "port": 8082 }]
   },
